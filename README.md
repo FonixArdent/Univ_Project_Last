@@ -4,10 +4,6 @@
 
 ---------------------------------------------------
 
-+ By **FonixArdent** (`Pseudonyme`)
-
----------------------------------------------------
-
 - ## This Git Is A University Project Don't Use It ⚠️
 - ##       It is public for specific people
 
